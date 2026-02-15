@@ -11,6 +11,29 @@ A production-ready FastAPI backend system that leverages NLP and ML to match res
 - **Authentication**: JWT-based auth with role-based access control (Admin, Recruiter, Student)
 - **Production-Ready**: Docker containerization, PostgreSQL database, comprehensive testing
 
+## 📸 Screenshots
+
+### API Documentation (Swagger UI)
+![Swagger UI](http://localhost:8000/docs)
+*Interactive API documentation available at `/docs`*
+
+### Database Management (pgAdmin)
+![pgAdmin Dashboard](http://localhost:5050)
+*Visual database management with pgAdmin*
+
+### Architecture Overview
+```mermaid
+graph TD
+    Client["Client / Frontend"] -->|HTTP Requests| API["API Layer (FastAPI)"]
+    API -->|Validation| Schemas["Pydantic Schemas"]
+    API -->|Business Logic| Services["Service Layer"]
+    Services -->|Data Access| Models["SQLAlchemy Models"]
+    Services -->|NLP & ML| ML["ML Pipeline"]
+    Models -->|Persist| DB[("PostgreSQL Database")]
+    ML -->|Extract| Spacy["spaCy NLP"]
+    ML -->|Predict| Sklearn["Scikit-learn Models"]
+```
+
 ## 🏗 Architecture
 
 ```
