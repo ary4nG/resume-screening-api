@@ -14,11 +14,11 @@ A production-ready FastAPI backend system that leverages NLP and ML to match res
 ## 📸 Screenshots
 
 ### API Documentation (Swagger UI)
-![Swagger UI](http://localhost:8000/docs)
+
 *Interactive API documentation available at `/docs`*
 
 ### Database Management (pgAdmin)
-![pgAdmin Dashboard](http://localhost:5050)
+
 *Visual database management with pgAdmin*
 
 ### Architecture Overview
