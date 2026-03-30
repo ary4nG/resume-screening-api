@@ -11,7 +11,6 @@ A production-ready FastAPI backend system that leverages NLP and ML to match res
 - **Authentication**: JWT-based auth with role-based access control (Admin, Recruiter, Student)
 - **Production-Ready**: Docker containerization, PostgreSQL database, comprehensive testing
 
-## 📸 Screenshots
 
 ### API Documentation (Swagger UI)
 
